@@ -1,0 +1,7 @@
+# CPU-only PyTorch keeps the install small (works on Streamlit Cloud and any laptop).
+# Happen to have an NVIDIA GPU? Install torch from https://pytorch.org first, then the rest.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+numpy
+scikit-learn>=1.3
+streamlit>=1.30

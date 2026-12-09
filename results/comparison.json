@@ -1,0 +1,59 @@
+{
+  "no_change": {
+    "char_acc": 0.8571395285361454,
+    "word_acc": 0.6207340631036703,
+    "amb_word_acc": 0.5975034737249721,
+    "word_error_rate": 0.3792659368963297,
+    "sent_acc": 0.0,
+    "n_sentences": 6775,
+    "n_words": 93180,
+    "ms_per_sentence": 4.3777522125807194e-05,
+    "errors_on_unseen_words_share": 0.03404074702886248
+  },
+  "word_lookup": {
+    "char_acc": 0.9807939392728992,
+    "word_acc": 0.9428740072977033,
+    "amb_word_acc": 0.9393749572902668,
+    "word_error_rate": 0.05712599270229668,
+    "sent_acc": 0.5061254612546126,
+    "n_sentences": 6775,
+    "n_words": 93180,
+    "ms_per_sentence": 0.021486000821159333,
+    "errors_on_unseen_words_share": 0.2194251362013902
+  },
+  "linear": {
+    "char_acc": 0.9780345243088148,
+    "word_acc": 0.9321528224940975,
+    "amb_word_acc": 0.9279970843488758,
+    "word_error_rate": 0.06784717750590252,
+    "sent_acc": 0.4448708487084871,
+    "n_sentences": 6775,
+    "n_words": 93180,
+    "ms_per_sentence": 3.9459442828414186,
+    "errors_on_unseen_words_share": 0.09411578614362544
+  },
+  "bilstm": {
+    "char_acc": 0.9890189264577633,
+    "word_acc": 0.9658188452457609,
+    "amb_word_acc": 0.9637251998815517,
+    "word_error_rate": 0.03418115475423911,
+    "sent_acc": 0.675129151291513,
+    "n_sentences": 6775,
+    "n_words": 93180,
+    "ms_per_sentence": 6.358316956410989,
+    "parameters": 2272010,
+    "errors_on_unseen_words_share": 0.12778649921507065
+  },
+  "transformer": {
+    "char_acc": 0.9741799977365474,
+    "word_acc": 0.9205623524361451,
+    "amb_word_acc": 0.9156966811689938,
+    "word_error_rate": 0.07943764756385485,
+    "sent_acc": 0.41653136531365315,
+    "n_sentences": 6775,
+    "n_words": 93180,
+    "ms_per_sentence": 4.671446318116136,
+    "parameters": 2057674,
+    "errors_on_unseen_words_share": 0.08254525803836801
+  }
+}

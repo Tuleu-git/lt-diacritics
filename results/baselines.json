@@ -1,0 +1,29 @@
+{
+  "no_change": {
+    "char_acc": 0.8571395285361454,
+    "word_acc": 0.6207340631036703,
+    "amb_word_acc": 0.5975034737249721,
+    "word_error_rate": 0.3792659368963297,
+    "sent_acc": 0.0,
+    "n_sentences": 6775,
+    "n_words": 93180
+  },
+  "word_lookup": {
+    "char_acc": 0.9807939392728992,
+    "word_acc": 0.9428740072977033,
+    "amb_word_acc": 0.9393749572902668,
+    "word_error_rate": 0.05712599270229668,
+    "sent_acc": 0.5061254612546126,
+    "n_sentences": 6775,
+    "n_words": 93180
+  },
+  "linear": {
+    "char_acc": 0.9780345243088148,
+    "word_acc": 0.9321528224940975,
+    "amb_word_acc": 0.9279970843488758,
+    "word_error_rate": 0.06784717750590252,
+    "sent_acc": 0.4448708487084871,
+    "n_sentences": 6775,
+    "n_words": 93180
+  }
+}
