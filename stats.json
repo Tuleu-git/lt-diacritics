@@ -1,0 +1,26 @@
+{
+  "ud-traindev": {
+    "train": 2147,
+    "val": 119,
+    "test": 119
+  },
+  "ud-test": {
+    "test": 656
+  },
+  "leipzig:lit_news_2020_300K": {
+    "train": 285068,
+    "val": 2000,
+    "test": 3000
+  },
+  "leipzig:lit_wikipedia_2021_300K": {
+    "train": 278611,
+    "val": 2000,
+    "test": 3000
+  },
+  "total": {
+    "train": 565826,
+    "val": 4119,
+    "test": 6775
+  },
+  "train_chars": 57049546
+}
